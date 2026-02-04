@@ -1,0 +1,83 @@
+object AppCamera: TAppCamera
+  Left = 0
+  Top = 0
+  Caption = 'Eletr'#244' Mococa - APP Camera (Inform'#225'tica ETIM)'
+  ClientHeight = 480
+  ClientWidth = 640
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object pnControle: TPanel
+    Align = Top
+    Size.Width = 640.000000000000000000
+    Size.Height = 73.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object btnLigar: TButton
+      Align = Left
+      Size.Width = 80.000000000000000000
+      Size.Height = 73.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = 'cameratoolbutton'
+      TabOrder = 0
+      Text = 'btnLigar'
+      OnClick = btnLigarClick
+    end
+    object btnTraseira: TButton
+      Align = Left
+      Position.X = 240.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 73.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = 'arrowdowntoolbuttonbordered'
+      TabOrder = 1
+      Text = 'btnTraseira'
+      OnClick = btnTraseiraClick
+    end
+    object btnFrontal: TButton
+      Align = Left
+      Position.X = 160.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 73.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = 'arrowuptoolbuttonbordered'
+      TabOrder = 2
+      Text = 'btnFrontal'
+      OnClick = btnFrontalClick
+    end
+    object btnDesligar: TButton
+      Align = Left
+      Position.X = 80.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 73.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = 'stoptoolbutton'
+      TabOrder = 3
+      OnClick = btnDesligarClick
+    end
+  end
+  object pnImagem: TPanel
+    Align = Client
+    Size.Width = 640.000000000000000000
+    Size.Height = 407.000000000000000000
+    Size.PlatformDefault = False
+    StyleLookup = 'calloutpanelstyle'
+    TabOrder = 1
+    object imgCamera: TImage
+      MultiResBitmap = <
+        item
+        end>
+      Align = Client
+      Size.Width = 640.000000000000000000
+      Size.Height = 407.000000000000000000
+      Size.PlatformDefault = False
+    end
+  end
+  object ccCamera: TCameraComponent
+    Kind = FrontCamera
+    OnSampleBufferReady = ccCameraSampleBufferReady
+    Left = 304
+    Top = 224
+  end
+end
